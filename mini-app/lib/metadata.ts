@@ -1,3 +1,3 @@
-export const title = "Mini App Factory App";
-export const description = "This app was created by the Mini App Factory!";
+export const title = "Meme Coin Fair Launch Pad with Bonding Curves (pump.fun style but optimized for Base culture)";
+export const description = "Develop a meme coin launchpad on Base using steep bonding curves for fair launches – anyone uploads a meme + name, it auto-deploys with liquidity. Add built-in social raiding tools (auto-post to Farcaster/X), dev revenue share that burns/buys back, and 'king of the hill' leaderboards for top daily pumps. Integrate directly into Base App for one-tap buys and viral notifications when coins hit milestones.";
 export const url = process.env.NEXT_PUBLIC_URL;
